@@ -1,5 +1,5 @@
 
-# HIRE SYN
+# HIRE SYNC
 
 ## AI-Powered Recruitment Assistant Platform
 
